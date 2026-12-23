@@ -22,4 +22,4 @@ Your mix is remembered in the browser.
 
 ## License
 
-GPL-3.0
+GPL-3.0-or-later
